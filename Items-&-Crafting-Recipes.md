@@ -6,6 +6,8 @@ The big bucket can hold up to 20 regular buckets worth of water or lava. To swit
 
 ![](https://imgur.com/ZckJnqs.png)
 
+***
+
 
 ### Satchel
 
