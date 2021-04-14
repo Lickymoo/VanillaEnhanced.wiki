@@ -26,4 +26,4 @@ ID: ENDER_ARROW
 
 Once shot, the player gets teleported to the location the arrow lands.
 
-![](https://imgur.com/cFq9rw5.png)
+![](https://imgur.com/DJ1EUl6.png)
